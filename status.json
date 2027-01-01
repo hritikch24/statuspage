@@ -5,65 +5,65 @@
       "displayName": "Cloudflare",
       "status": "degraded",
       "description": "Partially Degraded Service",
-      "lastChecked": "2027-01-01T18:17:42.402Z"
+      "lastChecked": "2027-01-01T23:53:24.140Z"
     },
     {
       "name": "azure",
       "displayName": "Azure Services",
       "status": "outage",
       "description": "Major incident affecting multiple services",
-      "lastChecked": "2027-01-01T18:17:43.668Z"
+      "lastChecked": "2027-01-01T23:53:25.497Z"
     },
     {
       "name": "confluent",
       "displayName": "Confluent Cloud",
       "status": "outage",
       "description": "Partial System Outage",
-      "lastChecked": "2027-01-01T18:17:42.509Z"
+      "lastChecked": "2027-01-01T23:53:24.150Z"
     },
     {
       "name": "nylas",
       "displayName": "Nylas",
       "status": "operational",
       "description": "No active incidents detected",
-      "lastChecked": "2027-01-01T18:17:42.737Z"
+      "lastChecked": "2027-01-01T23:53:24.483Z"
     },
     {
       "name": "sendgrid",
       "displayName": "SendGrid",
-      "status": "degraded",
-      "description": "Partially Degraded Service",
-      "lastChecked": "2027-01-01T18:17:42.838Z"
+      "status": "operational",
+      "description": "All Systems Operational",
+      "lastChecked": "2027-01-01T23:53:24.362Z"
     },
     {
       "name": "twilio",
       "displayName": "Twilio Communications",
-      "status": "degraded",
-      "description": "Partially Degraded Service",
-      "lastChecked": "2027-01-01T18:17:42.692Z"
+      "status": "operational",
+      "description": "All Systems Operational",
+      "lastChecked": "2027-01-01T23:53:24.361Z"
     },
     {
       "name": "postmark",
       "displayName": "Postmark",
       "status": "operational",
       "description": "All systems operational",
-      "lastChecked": "2027-01-01T18:17:42.836Z"
+      "lastChecked": "2027-01-01T23:53:24.411Z"
     },
     {
       "name": "zohomail",
       "displayName": "Zoho Mail",
       "status": "operational",
       "description": "All systems operational",
-      "lastChecked": "2027-01-01T18:17:44.082Z"
+      "lastChecked": "2027-01-01T23:53:26.335Z"
     },
     {
       "name": "mailgun",
       "displayName": "Mailgun",
       "status": "operational",
       "description": "All Systems Operational",
-      "lastChecked": "2027-01-01T18:17:42.770Z"
+      "lastChecked": "2027-01-01T23:53:24.484Z"
     }
   ],
-  "lastUpdated": "2027-01-01T18:17:44.082Z",
+  "lastUpdated": "2027-01-01T23:53:26.335Z",
   "overallStatus": "outage"
 }
